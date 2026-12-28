@@ -1,10 +1,10 @@
 {
   "name": "@buyuldawevv/gen",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Universal secure ID and number generator for JavaScript and TypeScript",
-  "type": "module",
   "license": "MIT",
   "author": "buyuldawevv",
+  "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -24,10 +24,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "prepublishOnly": "pnpm build"
-  },
-  "publishConfig": {
-    "access": "public"
+    "prepublishOnly": "npm build"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
@@ -35,6 +32,9 @@
     "tsup": "^9.0.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "repository": {
     "type": "git",
