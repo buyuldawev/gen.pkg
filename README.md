@@ -1,4 +1,4 @@
-# @buyuldawevv/gen
+# @buyuldawev/gen
 
 <p align="center">
   <strong>A lightweight and secure universal generator for JavaScript and TypeScript.</strong>

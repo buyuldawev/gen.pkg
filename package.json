@@ -1,6 +1,6 @@
 {
   "name": "@buyuldawevv/gen",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Universal secure ID and number generator for JavaScript and TypeScript",
   "license": "MIT",
   "author": "buyuldawevv",
@@ -38,6 +38,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/buyuldawevv/gen.pkg.git"
+    "url": "git+https://github.com/buyuldawev/gen.pkg.git"
   }
 }
