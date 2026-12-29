@@ -9,6 +9,7 @@
 </p>
 
 [![npm version](https://img.shields.io/npm/v/@buyuldawevv/gen?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/gen)
+[![npm downloads](https://img.shields.io/npm/dm/@buyuldawevv/gen?color=green&logo=npm&logoColor=white)](https://www.npmjs.com/package/@buyuldawevv/gen)
 [![License](https://img.shields.io/npm/l/@buyuldawevv/gen?color=green)](https://github.com/buyuldawev/gen.pkg/blob/main/LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-4a95f7?logo=github&logoColor=white)](https://github.com/buyuldawev/gen.pkg)
 
